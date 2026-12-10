@@ -1,6 +1,6 @@
 # AIFFEL Campus Online Code Peer Review Templete
-- 코더 : 황인성
-- 리뷰어 : 황인성
+- 코더 : 
+- 리뷰어 : 
 
 
 # PRT(Peer Review Template)
