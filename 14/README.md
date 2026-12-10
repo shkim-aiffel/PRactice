@@ -1,6 +1,7 @@
 # AIFFEL Campus Online Code Peer Review Templete
 - 코더 : 
-- 리뷰어 : 
+- 리뷰어 : 정다희
+<img width="1157" height="658" alt="image" src="https://github.com/user-attachments/assets/a934af02-da4a-45da-8fb5-a497fae81435" />
 
 
 # PRT(Peer Review Template)
